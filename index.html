@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Controle de EPI Teste</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Controle de Equipamentos de Proteção Individual (EPI)</h1>
+        
+        <form id="epiForm">
+            <input type="text" id="nomeEPI" placeholder="Nome do EPI" required>
+            <input type="text" id="lote" placeholder="Lote" required>
+            <input type="date" id="dataValidade" required>
+            <input type="number" id="quantidade" placeholder="Quantidade" required>
+            <button type="submit">Cadastrar EPI</button>
+        </form>
+
+        <h2>Lista de EPIs Cadastrados</h2>
+        <table id="epiTable">
+            <thead>
+                <tr>
+                    <th>Nome do EPI</th>
+                    <th>Lotes </th>
+                    <th>Data de Validade</th>
+                    <th>Quantidade</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
