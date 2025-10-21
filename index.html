@@ -1,38 +1,31 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>Controle de EPI Teste</title>
+    <link rel="stylesheet" href="pagina_login/style.css">
+    <title>EPI Controle</title>
 </head>
 <body>
-    <div class="container">
-        <h1>Controle de Equipamentos de Proteção Individual (EPI)</h1>
-        
-        <form id="epiForm">
-            <input type="text" id="nomeEPI" placeholder="Nome do EPI" required>
-            <input type="text" id="lote" placeholder="Lote" required>
-            <input type="date" id="dataValidade" required>
-            <input type="number" id="quantidade" placeholder="Quantidade" required>
-            <button type="submit">Cadastrar EPI</button>
-        </form>
+    <header>
+        <div id="logo"><h1>Controle de Equipamentos de Proteção Individual (EPI)</h1></div>
+        <a href="#">Login</a>
+    </header>
+    <main>
+        <a href="../Pagina 1/index.html" target="_blank" class="page">    
+            <div class="link">
+                <h1>Procurar EPI</h1>
+        </div>
+    </a>
+    <a href="#"  target="_blank" class="page">
+        <div class="link">
+            <H1>Relatório</H1>
+        </div>
+    </a>
+    </main>
 
-        <h2>Lista de EPIs Cadastrados</h2>
-        <table id="epiTable">
-            <thead>
-                <tr>
-                    <th>Nome do EPI</th>
-                    <th>Lotes </th>
-                    <th>Data de Validade</th>
-                    <th>Quantidade</th>
-                </tr>
-            </thead>
-            <tbody>
-            </tbody>
-        </table>
-    </div>
-
-    <script src="script.js"></script>
+    <footer>
+        <p>Contate-nos</p>
+    </footer>
 </body>
 </html>
